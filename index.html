@@ -261,6 +261,7 @@ dialog::backdrop { background: rgba(20,20,20,.45); }
 .texto h3 { font: 600 19px/1.2 var(--f-texto); margin: 28px 0 8px; }
 .texto p, .texto li { color: var(--grafite); }
 .texto li { margin: 6px 0; }
+.texto a { color: var(--destaque); text-underline-offset: 2px; }
 dl.glos { display: grid; grid-template-columns: 1fr; gap: 0; margin: 10px 0; }
 @media (min-width: 700px) { dl.glos { grid-template-columns: 200px 1fr; } }
 dl.glos dt { font: 600 11px/1.3 var(--f-rotulo); letter-spacing: .1em; text-transform: uppercase; padding: 10px 0 0; }
@@ -2657,6 +2658,8 @@ RENDER.notas = el => {
       <p>Os dados deste painel vêm da minha monografia de conclusão de curso (TCC), <em>Determinantes da demanda por setores e tipos de ingressos em jogos de futebol no estado de São Paulo</em>. Para ela, reuni e tabulei os borderôs dos jogos dos quatro grandes clubes de São Paulo: Corinthians, Palmeiras, Santos e São Paulo.
       Aqui o recorte é só o São Paulo como mandante no Morumbi. Os leitores de PDF são os mesmos da monografia, e a base continua sendo atualizada com os jogos novos.</p>
       <p>Fiz este painel com a ajuda do Claude, assistente de IA da Anthropic, que trabalhou comigo na organização dos dados, nos códigos de atualização e na construção do painel.</p>
+      <h3>Contato</h3>
+      <p>Dúvidas, correções e sugestões: <a href="mailto:gaetanogrinberg@gmail.com">gaetanogrinberg@gmail.com</a>.</p>
       <h3>Fonte</h3>
       <p>Boletins financeiros (borderôs) oficiais dos jogos do São Paulo como mandante no Morumbi (Estádio Cícero Pompeu de Toledo / MorumBIS):
       CBF, Série A e Copa do Brasil (${porFonte.get('CBF')?.n || 0} jogos); FPF, Paulistão (${porFonte.get('FPF')?.n || 0}); Conmebol, Libertadores e Sul-Americana (${J.filter(g => g.fonte === 'CONMEBOL' && g.origem !== 'imprensa').length}).
